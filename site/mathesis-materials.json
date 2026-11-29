@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hardin229634-defective-colourings",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hardin229634-defective-colourings",
-  "site_url": "https://papers.trureturing.org/hardin229634-defective-colourings/",
   "doi": "10.5281/zenodo.24497440",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hardin229634-defective-colourings",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hardin229634-defective-colourings/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hardin229634-defective-colourings"
 }
